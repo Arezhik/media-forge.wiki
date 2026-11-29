@@ -1,0 +1,1 @@
+User guides for the macOS apps in [Arezhik/media-forge](https://github.com/Arezhik/media-forge). Building the apps is covered in the repository README, not here.
