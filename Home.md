@@ -26,7 +26,7 @@ Check the version in the app's **About** window if a button is not where a page 
 
 - MKV Forge 1.2.0
 - MP4SubRip 1.1.0
-- PGS2SRT 0.3.1
+- PGS2SRT 1.1.0
 
 All three need macOS 15 or later, on Apple silicon or Intel.
 
